@@ -3,7 +3,9 @@ message: "If you use this software in your research, please cite it as below."
 title: "DLFluorescenceQuantifier: Quantitative Fluorescence Microscopy Analysis Suite"
 version: 1.0.2
 date-released: 2026-11-24
-authors:
+
+   
+    authors:
   - family-names: "Lattanzi"
     given-names: "Davide"
     affiliation: "University of Urbino Carlo Bo"
@@ -28,7 +30,7 @@ authors:
   - family-names: "Salucci"
     given-names: "Sara"
     affiliation: "University of Bologna"
- - family-names: "Menotta"
+  - family-names: "Menotta"
     given-names: "Michele"
     affiliation: "University of Urbino Carlo Bo"
   - family-names: "Rauti"
