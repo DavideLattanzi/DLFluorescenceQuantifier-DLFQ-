@@ -11,6 +11,8 @@
 - **Irene Zanchini** — Collaborator (University of Urbino Carlo Bo)
 - **Riham Osman** — Collaborator (University of Urbino Carlo Bo)
 - **Sara Salucci** — Collaborator (University of Bologna)
+- **Maria Gemma Nasoni** — Collaborator (University of Urbino Carlo Bo)
+- **Francesca Luchetti** — Collaborator (University of Urbino Carlo Bo)
 - **Michele Menotta** — Collaborator (University of Urbino Carlo Bo)
 - **Rossana Rauti** — Collaborator (University of Urbino Carlo Bo)
 
